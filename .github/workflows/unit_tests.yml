@@ -75,6 +75,7 @@ jobs:
 
     - name: Submit coverage
       uses: codecov/codecov-action@fdcc8476540edceab3de004e990f80d881c6cc00    # v5.5.0
+      continue-on-error: true
       with:
         env_vars: OS,PYTHON
         name: ${{ matrix.os }}-${{ matrix.python-version }}
