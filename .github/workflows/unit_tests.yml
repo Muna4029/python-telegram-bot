@@ -72,4 +72,4 @@ jobs:
         paths: |
           .test_report_no_optionals_junit.xml
           .test_report_optionals_junit.xml
-  
+
